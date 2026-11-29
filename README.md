@@ -114,6 +114,7 @@
 | [0035-search-insert-position](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0039-combination-sum) |
 | [0053-maximum-subarray](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0053-maximum-subarray) |
+| [0056-merge-intervals](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0059-spiral-matrix-ii) |
 | [0075-sort-colors](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0075-sort-colors) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -255,6 +256,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0268-missing-number) |
@@ -262,6 +264,7 @@
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
