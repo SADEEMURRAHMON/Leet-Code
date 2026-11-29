@@ -133,6 +133,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0733-flood-fill) |
+| [0739-daily-temperatures](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0739-daily-temperatures) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Hash Table
 |  |
@@ -155,6 +156,7 @@
 | [0155-min-stack](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0173-binary-search-tree-iterator) |
 | [0224-basic-calculator](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0224-basic-calculator) |
+| [0739-daily-temperatures](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0844-backspace-string-compare) |
 ## Bracket Sequences
 |  |
@@ -364,4 +366,8 @@
 |  |
 | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
