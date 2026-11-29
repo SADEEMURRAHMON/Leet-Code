@@ -71,6 +71,7 @@
 | [0020-valid-parentheses](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0125-valid-palindrome) |
 | [0224-basic-calculator](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0224-basic-calculator) |
+| [0242-valid-anagram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0412-fizz-buzz) |
 | [0844-backspace-string-compare](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0844-backspace-string-compare) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -139,6 +140,7 @@
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0560-subarray-sum-equals-k) |
@@ -261,6 +263,7 @@
 | [0056-merge-intervals](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 ## Quicksort
