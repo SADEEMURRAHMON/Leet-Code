@@ -121,6 +121,7 @@
 | [0120-triangle](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0136-single-number) |
+| [0200-number-of-islands](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0268-missing-number) |
@@ -241,6 +242,7 @@
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0099-recover-binary-search-tree) |
+| [0200-number-of-islands](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0785-is-graph-bipartite) |
@@ -290,6 +292,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0733-flood-fill) |
 | [0785-is-graph-bipartite](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0785-is-graph-bipartite) |
@@ -310,6 +313,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0200-number-of-islands) |
 | [0785-is-graph-bipartite](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
@@ -329,6 +333,7 @@
 |  |
 | ------- |
 | [0059-spiral-matrix-ii](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0059-spiral-matrix-ii) |
+| [0200-number-of-islands](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0733-flood-fill) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1091-shortest-path-in-binary-matrix) |
 <!---LeetCode Topics End-->
