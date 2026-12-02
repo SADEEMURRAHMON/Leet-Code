@@ -78,6 +78,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0139-word-break) |
 | [0224-basic-calculator](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0412-fizz-buzz) |
@@ -102,6 +103,7 @@
 | [0096-unique-binary-search-trees](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0096-unique-binary-search-trees) |
 | [0120-triangle](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0139-word-break](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0416-partition-equal-subset-sum) |
@@ -111,6 +113,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1137-n-th-tribonacci-number) |
 ## Number Theory
@@ -142,6 +145,7 @@
 | [0120-triangle](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0204-count-primes) |
@@ -167,6 +171,7 @@
 | [0013-roman-to-integer](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0139-word-break](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0141-linked-list-cycle) |
 | [0217-contains-duplicate](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0242-valid-anagram) |
@@ -194,6 +199,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0139-word-break) |
 ## Two Pointers
 |  |
 | ------- |
@@ -486,4 +492,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0084-largest-rectangle-in-histogram) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
