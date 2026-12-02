@@ -137,6 +137,7 @@
 | [0200-number-of-islands](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0217-contains-duplicate) |
+| [0218-the-skyline-problem](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0218-the-skyline-problem) |
 | [0268-missing-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0287-find-the-duplicate-number) |
 | [0322-coin-change](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0322-coin-change) |
@@ -230,6 +231,7 @@
 | [0053-maximum-subarray](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0053-maximum-subarray) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0218-the-skyline-problem](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0218-the-skyline-problem) |
 | [0347-top-k-frequent-elements](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 ## Tree
 |  |
@@ -294,6 +296,7 @@
 | [0088-merge-sorted-array](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0147-insertion-sort-list) |
 | [0217-contains-duplicate](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0217-contains-duplicate) |
+| [0218-the-skyline-problem](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0218-the-skyline-problem) |
 | [0242-valid-anagram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0347-top-k-frequent-elements) |
@@ -310,6 +313,7 @@
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0023-merge-k-sorted-lists) |
+| [0218-the-skyline-problem](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0218-the-skyline-problem) |
 | [0347-top-k-frequent-elements](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 ## Bucket Sort
 |  |
@@ -428,4 +432,20 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0207-course-schedule) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0218-the-skyline-problem) |
+## Segment Tree
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0218-the-skyline-problem) |
+## Sweep Line
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0218-the-skyline-problem) |
+## Ordered Set
+|  |
+| ------- |
+| [0218-the-skyline-problem](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0218-the-skyline-problem) |
 <!---LeetCode Topics End-->
