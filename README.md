@@ -87,6 +87,7 @@
 | [0059-spiral-matrix-ii](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0412-fizz-buzz) |
+| [0682-baseball-game](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0844-backspace-string-compare) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Dynamic Programming
@@ -144,6 +145,7 @@
 | [0347-top-k-frequent-elements](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0416-partition-equal-subset-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0560-subarray-sum-equals-k) |
+| [0682-baseball-game](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0724-find-pivot-index) |
 | [0733-flood-fill](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0733-flood-fill) |
 | [0739-daily-temperatures](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0739-daily-temperatures) |
@@ -170,6 +172,7 @@
 | [0173-binary-search-tree-iterator](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0173-binary-search-tree-iterator) |
 | [0224-basic-calculator](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0225-implement-stack-using-queues) |
+| [0682-baseball-game](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0844-backspace-string-compare) |
 ## Bracket Sequences
