@@ -19,6 +19,7 @@
 | [0007-reverse-integer](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0096-unique-binary-search-trees) |
@@ -128,6 +129,7 @@
 | [0053-maximum-subarray](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0059-spiral-matrix-ii) |
+| [0066-plus-one](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
