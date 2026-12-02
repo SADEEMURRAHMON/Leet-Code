@@ -134,6 +134,7 @@
 | [0059-spiral-matrix-ii](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0059-spiral-matrix-ii) |
 | [0066-plus-one](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0075-sort-colors) |
+| [0084-largest-rectangle-in-histogram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0120-triangle](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0120-triangle) |
@@ -174,6 +175,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0173-binary-search-tree-iterator) |
 | [0224-basic-calculator](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0224-basic-calculator) |
@@ -409,6 +411,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0739-daily-temperatures) |
 ## Knapsack Problem
 |  |
@@ -475,4 +478,8 @@
 |  |
 | ------- |
 | [1447-simplified-fractions](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1447-simplified-fractions) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
