@@ -34,6 +34,7 @@
 | [0509-fibonacci-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0633-sum-of-square-numbers) |
 | [1137-n-th-tribonacci-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1137-n-th-tribonacci-number) |
+| [1447-simplified-fractions](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1447-simplified-fractions) |
 | [1486-xor-operation-in-an-array](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1486-xor-operation-in-an-array) |
 ## Recursion
 |  |
@@ -81,6 +82,7 @@
 | [0412-fizz-buzz](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0424-longest-repeating-character-replacement) |
 | [0844-backspace-string-compare](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0844-backspace-string-compare) |
+| [1447-simplified-fractions](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1447-simplified-fractions) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Simulation
 |  |
@@ -115,6 +117,7 @@
 | ------- |
 | [0204-count-primes](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0258-add-digits) |
+| [1447-simplified-fractions](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1447-simplified-fractions) |
 ## Array
 |  |
 | ------- |
@@ -464,4 +467,12 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0225-implement-stack-using-queues) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1447-simplified-fractions) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1447-simplified-fractions](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1447-simplified-fractions) |
 <!---LeetCode Topics End-->
