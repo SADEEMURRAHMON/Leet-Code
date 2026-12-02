@@ -169,6 +169,7 @@
 | [0155-min-stack](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0173-binary-search-tree-iterator) |
 | [0224-basic-calculator](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0224-basic-calculator) |
+| [0225-implement-stack-using-queues](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0225-implement-stack-using-queues) |
 | [0739-daily-temperatures](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0844-backspace-string-compare) |
 ## Bracket Sequences
@@ -197,6 +198,7 @@
 | ------- |
 | [0155-min-stack](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0173-binary-search-tree-iterator) |
+| [0225-implement-stack-using-queues](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0225-implement-stack-using-queues) |
 | [0707-design-linked-list](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0707-design-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -448,4 +450,8 @@
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0218-the-skyline-problem) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
