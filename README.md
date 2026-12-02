@@ -33,6 +33,7 @@
 | [0509-fibonacci-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0633-sum-of-square-numbers) |
 | [1137-n-th-tribonacci-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1137-n-th-tribonacci-number) |
+| [1486-xor-operation-in-an-array](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1486-xor-operation-in-an-array) |
 ## Recursion
 |  |
 | ------- |
@@ -64,6 +65,7 @@
 | [0268-missing-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0287-find-the-duplicate-number) |
 | [0342-power-of-four](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0342-power-of-four) |
+| [1486-xor-operation-in-an-array](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1486-xor-operation-in-an-array) |
 ## String
 |  |
 | ------- |
