@@ -99,6 +99,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0070-climbing-stairs) |
 | [0096-unique-binary-search-trees](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0096-unique-binary-search-trees) |
@@ -135,6 +136,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0039-combination-sum) |
+| [0042-trapping-rain-water](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0046-permutations) |
 | [0049-group-anagrams](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0053-maximum-subarray) |
@@ -188,6 +190,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0173-binary-search-tree-iterator) |
@@ -212,6 +215,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0125-valid-palindrome) |
@@ -428,6 +432,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0739-daily-temperatures) |
 ## Knapsack Problem
