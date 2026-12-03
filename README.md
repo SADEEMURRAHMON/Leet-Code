@@ -313,6 +313,7 @@
 | [0226-invert-binary-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0733-flood-fill](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1971-find-if-path-exists-in-graph) |
 ## Iterator
@@ -356,6 +357,7 @@
 | [0218-the-skyline-problem](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0218-the-skyline-problem) |
 | [0347-top-k-frequent-elements](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0355-design-twitter) |
+| [0743-network-delay-time](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0743-network-delay-time) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -378,6 +380,7 @@
 | [0226-invert-binary-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0322-coin-change) |
 | [0733-flood-fill](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0733-flood-fill) |
+| [0743-network-delay-time](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1971-find-if-path-exists-in-graph](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1971-find-if-path-exists-in-graph) |
@@ -403,6 +406,7 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0207-course-schedule) |
+| [0743-network-delay-time](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0785-is-graph-bipartite) |
 | [1971-find-if-path-exists-in-graph](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Coloring
@@ -512,4 +516,12 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0139-word-break) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
