@@ -57,6 +57,7 @@
 | [0268-missing-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0287-find-the-duplicate-number) |
 | [0633-sum-of-square-numbers](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0633-sum-of-square-numbers) |
+| [1901-find-a-peak-element-ii](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1901-find-a-peak-element-ii) |
 ## Newton's Method
 |  |
 | ------- |
@@ -174,6 +175,7 @@
 | [0739-daily-temperatures](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0739-daily-temperatures) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1480-running-sum-of-1d-array) |
+| [1901-find-a-peak-element-ii](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1901-find-a-peak-element-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Hash Table
 |  |
@@ -435,6 +437,7 @@
 | [0200-number-of-islands](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0733-flood-fill) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1901-find-a-peak-element-ii](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1901-find-a-peak-element-ii) |
 ## Sliding Window
 |  |
 | ------- |
