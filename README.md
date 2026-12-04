@@ -180,6 +180,7 @@
 | [0739-daily-temperatures](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0739-daily-temperatures) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1480-running-sum-of-1d-array) |
+| [1514-path-with-maximum-probability](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1901-find-a-peak-element-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Hash Table
@@ -381,6 +382,7 @@
 | [0347-top-k-frequent-elements](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0355-design-twitter) |
 | [0743-network-delay-time](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1514-path-with-maximum-probability) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Bucket Sort
 |  |
@@ -433,6 +435,7 @@
 | [0207-course-schedule](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0207-course-schedule) |
 | [0743-network-delay-time](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0785-is-graph-bipartite) |
+| [1514-path-with-maximum-probability](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1514-path-with-maximum-probability) |
 | [1971-find-if-path-exists-in-graph](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Coloring
 |  |
@@ -547,10 +550,12 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1514-path-with-maximum-probability) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0743-network-delay-time) |
+| [1514-path-with-maximum-probability](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1514-path-with-maximum-probability) |
 ## Doubly-Linked List
 |  |
 | ------- |
