@@ -94,6 +94,7 @@
 | [0551-student-attendance-record-i](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0551-student-attendance-record-i) |
 | [0844-backspace-string-compare](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0844-backspace-string-compare) |
 | [1447-simplified-fractions](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1447-simplified-fractions) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Simulation
 |  |
@@ -205,6 +206,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0560-subarray-sum-equals-k) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Stack
 |  |
