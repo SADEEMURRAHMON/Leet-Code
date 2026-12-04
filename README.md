@@ -87,6 +87,7 @@
 | [0242-valid-anagram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0424-longest-repeating-character-replacement) |
+| [0551-student-attendance-record-i](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0551-student-attendance-record-i) |
 | [0844-backspace-string-compare](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0844-backspace-string-compare) |
 | [1447-simplified-fractions](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1447-simplified-fractions) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/2243-calculate-digit-sum-of-a-string) |
