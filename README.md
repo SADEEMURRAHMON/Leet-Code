@@ -293,6 +293,7 @@
 | [0226-invert-binary-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0501-find-mode-in-binary-search-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -307,6 +308,7 @@
 | [0226-invert-binary-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0501-find-mode-in-binary-search-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -328,6 +330,7 @@
 | [0226-invert-binary-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0226-invert-binary-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0501-find-mode-in-binary-search-tree) |
+| [0543-diameter-of-binary-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0543-diameter-of-binary-tree) |
 | [0733-flood-fill](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0785-is-graph-bipartite) |
@@ -548,4 +551,8 @@
 |  |
 | ------- |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
