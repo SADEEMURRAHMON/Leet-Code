@@ -105,6 +105,7 @@
 | [0682-baseball-game](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0844-backspace-string-compare) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2974-minimum-number-game](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/2974-minimum-number-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Dynamic Programming
 |  |
@@ -183,6 +184,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1480-running-sum-of-1d-array) |
 | [1514-path-with-maximum-probability](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1514-path-with-maximum-probability) |
 | [1901-find-a-peak-element-ii](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1901-find-a-peak-element-ii) |
+| [2974-minimum-number-game](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/2974-minimum-number-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Hash Table
 |  |
@@ -366,6 +368,7 @@
 | [0242-valid-anagram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0347-top-k-frequent-elements) |
+| [2974-minimum-number-game](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/2974-minimum-number-game) |
 ## Quicksort
 |  |
 | ------- |
@@ -385,6 +388,7 @@
 | [0355-design-twitter](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0355-design-twitter) |
 | [0743-network-delay-time](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0743-network-delay-time) |
 | [1514-path-with-maximum-probability](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/1514-path-with-maximum-probability) |
+| [2974-minimum-number-game](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/2974-minimum-number-game) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Bucket Sort
 |  |
