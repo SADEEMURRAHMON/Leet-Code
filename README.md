@@ -88,6 +88,7 @@
 | [0140-word-break-ii](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0140-word-break-ii) |
 | [0224-basic-calculator](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0424-longest-repeating-character-replacement) |
 | [0551-student-attendance-record-i](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0551-student-attendance-record-i) |
@@ -199,6 +200,7 @@
 | [0268-missing-number](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0347-top-k-frequent-elements) |
 | [0355-design-twitter](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0355-design-twitter) |
+| [0387-first-unique-character-in-a-string](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0560-subarray-sum-equals-k) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -392,6 +394,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0387-first-unique-character-in-a-string) |
 ## Quickselect
 |  |
 | ------- |
@@ -530,6 +533,7 @@
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0225-implement-stack-using-queues) |
+| [0387-first-unique-character-in-a-string](https://github.com/SADEEMURRAHMON/Leet-Code/tree/master/0387-first-unique-character-in-a-string) |
 ## Euclidean Algorithm
 |  |
 | ------- |
